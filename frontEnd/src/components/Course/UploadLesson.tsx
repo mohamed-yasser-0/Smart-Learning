@@ -85,7 +85,6 @@ const TYPE_TEXT = {
   },
 };
 
-// الـ AI ساعات بيرجّع JSON جوه ```json fences
 const parseAiJson = (raw: string) =>
   JSON.parse(
     String(raw)
@@ -97,7 +96,6 @@ interface Question {
   options: string[];
   correctIndex: number;
 }
-const queryClient = useQueryClient();
 interface Data {
   title: string;
   order: number;
@@ -232,6 +230,7 @@ function QuestionEditor({
 // ---------------------------------------------------------------------------
 
 export default function UploadLesson() {
+  const queryClient = useQueryClient();
   const { id: courseId } = useParams();
   const navigate = useNavigate();
 
