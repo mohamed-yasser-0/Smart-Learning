@@ -16,7 +16,7 @@ const UploadLesson = lazy(() => import("./components/Course/UploadLesson"));
 const UploadCourse = lazy(() => import("./components/Course/UploadCourse"));
 // const Quizzes = lazy(() => import("./components/Quizzes/Quizzes.jsx"));
 // const QuizQuestion = lazy(() => import("./components/Quizzes/QuizQuestion.js"));
-// const Progress = lazy(() => import("./components/Progress.js"));
+const Progress = lazy(() => import("./components/Progress.js"));
 // const ForYou = lazy(() => import("./components/For-you.js"));
 
 function PageLoader() {
@@ -113,9 +113,9 @@ function App({ mode, setMode }: AppProps) {
             path="/courses/:id/UploadLesson"
             element={page(<UploadLesson />)}
           />
+          <Route path="/progress" element={page(<Progress />)} />
           {/* <Route path="/quizzes" element={page(<Quizzes />)} />
           <Route path="/quizzes/question" element={page(<QuizQuestion />)} />
-          <Route path="/progress" element={page(<Progress />)} />
           <Route path="/for-you" element={page(<ForYou />)} /> */}
           <Route path="*" element={<NotFound />} />
         </Route>
